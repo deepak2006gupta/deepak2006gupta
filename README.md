@@ -120,15 +120,6 @@ A MERN-based learning platform with course management, student enrollments, quiz
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deepak2006gupta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Deepak's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepak2006gupta&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="left">
